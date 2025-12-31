@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #07081f;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HOME */
+#home {
+  height: 100vh;
+  position: relative;
+}
+
+#sky {
+  position: absolute;
+  inset: 0;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  top: 40%;
+}
+
+button {
+  background: linear-gradient(135deg, #ff79c6, #8be9fd);
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* MAIN */
+.hidden {
+  display: none;
+}
+
+#main {
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.sub {
+  text-align: center;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+/* STICKERS */
+.stickers {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.sticker {
+  width: 90px;
+  height: 90px;
+  border-radius: 20px;
+  background-size: cover;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.sticker:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Fake SVG-style cats */
+.cat1 { background: radial-gradient(circle at 30% 30%, #ffb3c6, #ff79c6); }
+.cat2 { background: radial-gradient(circle at 30% 30%, #cdb4db, #9d4edd); }
+.cat3 { background: radial-gradient(circle at 30% 30%, #a2d2ff, #3a86ff); }
+
+/* CARDS */
+.card {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-right: 8px;
+}
